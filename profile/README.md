@@ -1,8 +1,8 @@
 # Smart Construction & Smart Cities (SC²) Lab
-The **SC² Lab** conducts research in **Smart Construction and Smart Cities**, leveraging advanced automation and information technologies through **Cyber-Physical Systems (CPS)** to address critical challenges across the built environment and communities.
+The **SC² Lab** integrates engineering and computing to understand and improve how we build, live, and learn. Our research spans three interconnected areas: **Smart Construction, Smart Cities, and Smart Education**. Leveraging emerging technologies and artificial intelligence (AI), we focus on human-centered digital twins and cyber-physical systems (CPS) to advance fundamental knowledge and develop practical solutions to real-world challenges.
 
-This GitHub hosts public repositories related to our research projects to support open science, reproducible research, and collaboration within the broader research community.
-</br></br>
+This GitHub organization hosts public repositories associated with our research projects to support open science, reproducible research, and interdisciplinary collaboration within the broader research community.
+<br><br>
 
 ## Lab Director
 **Dr. Yoojun Kim**  
